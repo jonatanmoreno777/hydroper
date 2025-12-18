@@ -1,0 +1,21 @@
+# Essential dependencies for HydroPer
+pandas>=1.3.0
+numpy>=1.21.0
+requests>=2.26.0
+scikit-learn>=1.0.0
+plotly>=5.3.0
+tqdm>=4.62.0
+
+# Optional dependencies for extended functionality
+# folium>=0.12.0
+# geopandas>=0.10.0
+# holoviews>=1.14.0
+# bokeh>=2.4.0
+# xgboost>=1.5.0
+# catboost>=1.0.0
+
+# Development dependencies
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.0.0
